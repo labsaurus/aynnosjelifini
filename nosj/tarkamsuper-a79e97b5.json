@@ -1,6 +1,7 @@
 {
   "enabled": true,
   "useTestUnits": true,
+  "network": "both",
   "main": "admob",
   "unity": {
     "enabled": true,
