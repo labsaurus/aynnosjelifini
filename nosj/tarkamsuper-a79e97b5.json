@@ -3,6 +3,7 @@
   "useTestUnits": true,
   "network": "both",
   "main": "admob",
+  "matchCoinPercent": 50,
   "unity": {
     "enabled": true,
     "gameId": "800561805",
@@ -35,7 +36,7 @@
   "rewarded": {
     "enabled": true,
     "unitId": "",
-    "coinReward": 100,
+    "coinReward": 50,
     "dailyLimit": 5,
     "doubleCoins": true
   },
