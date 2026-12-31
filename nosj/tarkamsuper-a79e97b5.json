@@ -26,7 +26,7 @@
     }
   },
   "appOpen": {
-    "enabled": true,
+    "enabled": false,
     "unitId": "",
     "coldStart": true,
     "skipFirstLaunches": 1,
